@@ -1,0 +1,15 @@
+{
+  "build": "ybtw-f53955",
+  "stack": [
+    "lua",
+    "bash",
+    "rust"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 249,
+  "rev": "2n88-2af8"
+}
